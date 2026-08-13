@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shiddi Saree Centre, Batiyagarh - Sarees for every occasion. Order easily on WhatsApp.">
+<title>Shiddi Saree Centre | शिद्धि साड़ी सेंटर</title>
+<style>
+:root{--maroon:#8b1238;--deep:#5d0927;--gold:#d9a928;--cream:#fff8eb;--ink:#35151f;--green:#18a957}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,"Noto Serif Devanagari",serif;background:var(--cream);color:var(--ink);line-height:1.6}
+a{text-decoration:none;color:inherit}
+.top{background:var(--deep);color:#fff;padding:8px 5%;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:14px}
+header{background:#fffdf7;border-bottom:4px solid var(--gold);position:sticky;top:0;z-index:50;box-shadow:0 2px 14px #0002}
+.brand{max-width:1180px;margin:auto;padding:12px 20px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:14px}
+.logo-mark{width:62px;height:62px;border:3px solid var(--gold);border-radius:50%;background:var(--deep);color:#f7d76d;display:grid;place-items:center;font-weight:bold;font-size:23px}
+.logo h1{font-size:28px;color:var(--maroon);letter-spacing:1px}
+.logo p{font-size:15px;color:#6b2538}
+.phones{font-weight:bold;color:var(--deep);text-align:right}
+nav{background:var(--maroon);color:#fff}
+.navin{max-width:1180px;margin:auto;display:flex;justify-content:center;gap:5px;flex-wrap:wrap}
+nav a{padding:10px 14px;font-size:15px;border-radius:4px}
+nav a:hover{background:#fff2;color:#fff}
+.hero{min-height:480px;background:linear-gradient(90deg,#3c071b99,#3c071b20),url("https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=1800&q=85") center/cover;display:grid;place-items:center;text-align:center;color:#fff;padding:50px 20px}
+.hero-box{max-width:850px;background:#4a061dcc;padding:35px 28px;border:2px solid #e6bd45;border-radius:18px;box-shadow:0 15px 40px #0006}
+.badge{display:inline-block;background:var(--gold);color:#4d071e;padding:6px 15px;border-radius:30px;font-weight:bold;margin-bottom:12px}
+.hero h2{font-size:clamp(38px,7vw,70px);line-height:1.05;margin-bottom:10px}
+.hero h3{font-size:clamp(23px,4vw,36px);margin-bottom:8px}
+.hero p{font-size:18px}
+.btn{display:inline-block;background:var(--gold);color:#4d071e;padding:12px 22px;border-radius:28px;font-weight:bold;margin-top:18px;border:0;cursor:pointer}
+.btn.whatsapp{background:var(--green);color:#fff}
+section{max-width:1180px;margin:auto;padding:55px 20px}
+.title{text-align:center;color:var(--maroon);font-size:30px;margin-bottom:30px}
+.title:before,.title:after{content:" ✦ ";color:var(--gold)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px}
+.card{background:#fff;border:1px solid #ead9bb;border-radius:14px;padding:20px;text-align:center;box-shadow:0 6px 18px #5d092715}
+.card .icon{font-size:34px;margin-bottom:7px}
+.card h3{color:var(--maroon);font-size:18px}
+.card p{font-family:Arial,sans-serif;font-size:14px;color:#684550}
+.features{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+.feature{padding:20px;background:#fff;border-radius:14px;text-align:center;border-top:4px solid var(--gold);box-shadow:0 5px 18px #00000010}
+.sale{max-width:none;background:linear-gradient(120deg,var(--deep),var(--maroon));color:#fff;text-align:center;padding:45px 20px;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold)}
+.sale h2{font-size:42px;color:#ffd84e}
+.sale p{font-size:20px}
+.sale small{display:block;margin-top:8px;opacity:.85}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:center}
+.about-img{min-height:300px;border-radius:18px;background:url("https://images.unsplash.com/photo-1583391733956-6c78276477e2?auto=format&fit=crop&w=1000&q=85") center/cover}
+.about-text{background:#fff;padding:28px;border-radius:18px;box-shadow:0 6px 20px #0001}
+.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.contact-box{background:#fff;padding:22px;border-radius:15px;border:1px solid #ead9bb}
+.contact-box h3{color:var(--maroon);margin-bottom:8px}
+.map{width:100%;height:270px;border:0;border-radius:15px}
+footer{background:var(--deep);color:#fff;padding:35px 20px;text-align:center;border-top:4px solid var(--gold)}
+footer .brandfoot{font-size:25px;color:#f2cf5b;font-weight:bold}
+.float{position:fixed;right:18px;bottom:18px;background:var(--green);color:#fff;padding:13px 19px;border-radius:30px;font-weight:bold;box-shadow:0 6px 22px #0005;z-index:100}
+@media(max-width:700px){
+ .top{justify-content:center;text-align:center;font-size:12px}
+ .brand{padding:10px 12px}.logo-mark{width:48px;height:48px;font-size:18px}.logo h1{font-size:21px}.logo p{font-size:12px}.phones{font-size:11px}
+ nav a{font-size:13px;padding:8px 9px}
+ .hero{min-height:470px;padding:25px 14px}.hero-box{padding:27px 16px}
+ .hero h2{font-size:40px}.hero h3{font-size:24px}
+ section{padding:40px 14px}.title{font-size:25px}
+ .about,.contact{grid-template-columns:1fr}
+ .about-img{min-height:250px}
+ .float{right:10px;bottom:10px;padding:11px 14px;font-size:14px}
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <span>📍 Near Post Office, Batiyagarh, Madhya Pradesh</span>
+  <span>✨ Tradition Wears Beautifully | परंपरा, खूबसूरती के साथ</span>
+</div>
+
+<header>
+  <div class="brand">
+    <a class="logo" href="#home">
+      <div class="logo-mark">SC</div>
+      <div><h1>SHIDDI SAREE CENTRE</h1><p>शिद्धि साड़ी सेंटर • हर मौके के लिए खास साड़ी</p></div>
+    </a>
+    <div class="phones">📱 9893119554<br>📱 9685282697</div>
+  </div>
+  <nav><div class="navin">
+    <a href="#home">⌂ Home / होम</a>
+    <a href="#products">🛍 Products / उत्पाद</a>
+    <a href="#new">✨ New Arrivals</a>
+    <a href="#sale">🔥 Festive Sale</a>
+    <a href="#about">♡ About Us</a>
+    <a href="#contact">☎ Contact</a>
+  </div></nav>
+</header>
+
+<main id="home">
+<section class="hero">
+  <div class="hero-box">
+    <span class="badge">FESTIVE COLLECTION • त्योहार स्पेशल</span>
+    <h2>SHIDDI</h2>
+    <h3>SAREE CENTRE</h3>
+    <p>हर मौके के लिए, एक खास साड़ी ❤️</p>
+    <p>A Special Saree for Every Occasion</p>
+    <a class="btn" href="#products">Explore Collection →</a>
+  </div>
+</section>
+
+<section id="products">
+  <h2 class="title">हमारी श्रेणियाँ / Our Categories</h2>
+  <div class="grid">
+    <div class="card"><div class="icon">🥻</div><h3>Bridal Sarees</h3><p>ब्राइडल साड़ियाँ</p></div>
+    <div class="card"><div class="icon">✨</div><h3>Designer Sarees</h3><p>डिजाइनर साड़ियाँ</p></div>
+    <div class="card"><div class="icon">👑</div><h3>Silk Sarees</h3><p>सिल्क साड़ियाँ</p></div>
+    <div class="card"><div class="icon">🌼</div><h3>Cotton Sarees</h3><p>कॉटन साड़ियाँ</p></div>
+    <div class="card"><div class="icon">💃</div><h3>Party Wear</h3><p>पार्टी वियर</p></div>
+    <div class="card"><div class="icon">🌸</div><h3>Printed Sarees</h3><p>प्रिंटेड साड़ियाँ</p></div>
+  </div>
+</section>
+
+<section id="new">
+  <h2 class="title">हमारी खासियत / Why Choose Us?</h2>
+  <div class="grid features">
+    <div class="feature"><div class="icon">✓</div><h3>Best Quality</h3><p>बेहतरीन गुणवत्ता</p></div>
+    <div class="feature"><div class="icon">✦</div><h3>Latest Designs</h3><p>नवीनतम डिजाइन</p></div>
+    <div class="feature"><div class="icon">₹</div><h3>Reasonable Price</h3><p>उचित दाम</p></div>
+    <div class="feature"><div class="icon">♥</div><h3>Customer Satisfaction</h3><p>ग्राहक संतुष्टि</p></div>
+    <div class="feature"><div class="icon">☘</div><h3>Easy WhatsApp Order</h3><p>आसान WhatsApp ऑर्डर</p></div>
+  </div>
+</section>
+
+<div id="sale" class="sale">
+  <h2>FESTIVE SEASON SALE 🎉</h2>
+  <p>त्योहारों की खुशियाँ, अब और भी खास!</p>
+  <strong>Special Festive Offers</strong>
+  <small>Sale offers can be updated here for Diwali, Navratri, Wedding Season, Karwa Chauth, New Year & more.</small>
+</div>
+
+<section id="about">
+  <h2 class="title">हमारे बारे में / About Us</h2>
+  <div class="about">
+    <div class="about-img"></div>
+    <div class="about-text">
+      <h2 style="color:var(--maroon)">Shiddi Saree Centre, Batiyagarh</h2>
+      <p>हम आपके लिए खूबसूरत और ट्रेंडी साड़ियों का शानदार कलेक्शन लाते हैं। हमारा उद्देश्य है बेहतरीन क्वालिटी, उचित दाम और अच्छा ग्राहक अनुभव देना।</p>
+      <br>
+      <p>Welcome to Shiddi Saree Centre, Batiyagarh. We bring beautiful sarees for every occasion with a focus on quality, variety and customer satisfaction.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2 class="title">संपर्क करें / Contact Us</h2>
+  <div class="contact">
+    <div class="contact-box">
+      <h3>📱 Call / WhatsApp</h3>
+      <p><a href="tel:+919893119554">9893119554</a></p>
+      <p><a href="tel:+919685282697">9685282697</a></p>
+      <a class="btn whatsapp" href="https://wa.me/919893119554?text=Namaste%20Shiddi%20Saree%20Centre%2C%20mujhe%20saree%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank">💬 WhatsApp Us</a>
+    </div>
+    <div class="contact-box">
+      <h3>📍 Our Location</h3>
+      <p>Near Post Office,<br>Batiyagarh, Madhya Pradesh</p>
+      <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Shiddi+Saree+Centre+Near+Post+Office+Batiyagarh+Madhya+Pradesh" target="_blank">🗺️ Google Maps</a>
+    </div>
+    <div class="contact-box">
+      <h3>🕘 Store Hours</h3>
+      <p>Mon – Sun / सोमवार – रविवार</p>
+      <p><strong>9:00 AM – 8:00 PM</strong></p>
+      <p>For orders, simply WhatsApp us.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="brandfoot">✦ SHIDDI SAREE CENTRE ✦</div>
+  <p>शिद्धि साड़ी सेंटर • Batiyagarh, Madhya Pradesh</p>
+  <p style="margin-top:10px">© 2026 Shiddi Saree Centre. All Rights Reserved.</p>
+</footer>
+
+<a class="float" href="https://wa.me/919893119554?text=Namaste%20Shiddi%20Saree%20Centre%2C%20mujhe%20saree%20ke%20baare%20mein%20jaankari%20chahiye." target="_blank">💬 Order on WhatsApp</a>
+
+</body>
+</html>
